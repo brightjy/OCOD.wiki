@@ -14,4 +14,11 @@
 
      사용자가 어떻게 호스트 파일에 접근하는가를 관리. ex) Http Server
 
+  - __*가장 기본적인 단계에서*...__
+
+     ![webServer](https://github.com/brightjy/OCOD/blob/master/imageForWiki/webServer.PNG)
+
+     브라우저에서 HTTP를 통해 파일을 요청 -> 요청이 올바른 웹 서버(하드웨어)에 도달하였을 때, HTTP 서버（software)는 요청된 문서를 HTTP를 이용해 보내준다. 
+
      
+
